@@ -1,6 +1,5 @@
 package com.piomendes.firechat
 
-import android.widget.Button
 import android.widget.Toast
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
@@ -92,7 +91,6 @@ fun EnterTokenDialog(
                 ) {
                     Text(text = "Submit")
                 }
-
             }
         }
     }
