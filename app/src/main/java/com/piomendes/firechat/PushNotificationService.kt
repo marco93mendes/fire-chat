@@ -14,8 +14,4 @@ class PushNotificationService: FirebaseMessagingService() {
         super.onMessageReceived(message)
         //Respond to received messages
     }
-
-
-
-
 }

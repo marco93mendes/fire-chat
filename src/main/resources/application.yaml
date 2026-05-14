@@ -1,0 +1,8 @@
+ktor:
+  deployment:
+    port: 8080
+  application:
+    modules:
+      - com.piomendes.SerializationKt.configureSerialization
+      - com.piomendes.ResourcesKt.configureResources
+      - com.piomendes.RoutingKt.configureRouting

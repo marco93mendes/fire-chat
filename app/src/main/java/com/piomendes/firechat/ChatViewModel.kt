@@ -68,8 +68,6 @@ class ChatViewModel: ViewModel() {
             } catch (e: IOException) {
                 e.printStackTrace()
             }
-
-
         }
     }
 }
